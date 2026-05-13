@@ -2,7 +2,7 @@
 
 A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP**. This project features a cinematic 3D environment with anti-gravity physics, holographic UI elements, and advanced post-processing.
 
-![AETHER Preview](/C:/Users/Pranav/.gemini/antigravity/brain/b6da9fcf-9f85-4338-96e3-3f7ad3484a9a/final_result_1778676138900.png)
+![AETHER Preview](https://aetherpranav.netlify.app/)
 
 ## ✨ Features
 
@@ -32,7 +32,7 @@ A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP*
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/aether-landing-page.git
+   git clone https://github.com/shivsahai964/AETHER.git
    cd aether-landing-page
    ```
 
@@ -51,21 +51,3 @@ A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP*
    npm run build
    ```
 
-## 📁 Project Structure
-
-```text
-├── index.html          # Main entry point and UI overlay
-├── src/
-│   ├── main.js         # Three.js scene and interaction logic
-│   ├── style.css       # Core design system and animations
-│   └── assets/         # Static assets and textures
-├── public/             # Public assets
-└── package.json        # Project dependencies and scripts
-```
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-Created with ❤️ by Antigravity
