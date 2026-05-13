@@ -1,53 +1,79 @@
-# 🌌 AETHER | Futuristic 3D Landing Page
+# 🌌 AETHER | Neural-Spatial Research Platform
 
-A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP**. This project features a cinematic 3D environment with anti-gravity physics, holographic UI elements, and advanced post-processing.
+A high-fidelity, immersive 3D experience built for the post-digital era. **AETHER** transforms raw data into cinematic spatial environments using **Three.js**, **Vite**, and **GSAP**.
 
-https://aetherpranav.netlify.app
+> **Live Transmission:** [aetherpranav.netlify.app](https://aetherpranav.netlify.app)
 
-## ✨ Features
+---
 
-- **🛸 Anti-Gravity Physics**: Neon spheres float upward with organic motion and react to mouse movement with smooth repulsion.
-- **✨ Dynamic Galaxy**: A rotating background of 10,000 stars creating immense depth and atmosphere.
-- **📟 Holographic UI**: Glassmorphism status panels with animated scanning effects and real-time progress bars.
-- **🎥 Cinematic Post-Processing**:
-  - **UnrealBloom**: High-fidelity neon glow.
-  - **Bokeh (Depth of Field)**: Professional lens blur effect.
-  - **Smooth Parallax**: Subtle camera drift based on mouse position.
-- **🌟 Twinkling Starfield**: Thousands of particles with dynamic opacity and size modulation.
-- **⚡ High Performance**: Optimized rendering using Three.js and Vite's fast build system.
+## 🔬 Core Protocols
 
-## 🛠️ Tech Stack
+### 🪐 Interactive Spatial Engine
+A fully interactive 3D solar system featuring high-resolution planetary bodies, dynamic orbital paths, and real-time celestial telemetry.
+- **Neural Focus**: Tap/Click on any planet to engage a cinematic camera zoom and lock.
+- **Atmospheric Post-Processing**: UnrealBloom and Bokeh effects create a premium, depth-rich environment.
 
-- **Three.js**: 3D Graphics Engine
-- **Vite**: Modern Frontend Tooling
-- **GSAP**: Industry-standard Animations
-- **Vanilla CSS**: Premium design system with Glassmorphism
-- **HTML5**: Semantic structure
+### 📟 Neural Calibration Loader (Liquid Neon)
+A cinematic initialization sequence that simulates a neural sync with the Aether core.
+- **Liquid Fill Logic**: Logo text fills with neon energy in real-time as the system synchronizes.
+- **Intelligent Link Detection**: Loading speed dynamically adjusts based on the user's internet speed (via Network Information API).
 
-## 🚀 Getting Started
+### 📱 Universal Responsive Engine
+Built with a "Fluid-First" architecture to ensure perfect calibration on any device.
+- **Adaptive FOV**: The 3D camera automatically adjusts its Field of View (FOV) and Z-position for vertical mobile screens.
+- **Fluid Typography**: Uses CSS `clamp()` logic to scale text fluidly between 4K monitors and mobile phones.
+- **Glassmorphism UI**: High-contrast, frosted glass panels with animated scanning effects and real-time telemetry readouts.
+
+---
+
+## 🛠️ Technology Stack
+
+| Sector | Technology |
+| :--- | :--- |
+| **Graphics** | Three.js (WebGL) |
+| **Animation** | GSAP (GreenSock Animation Platform) |
+| **Tooling** | Vite (HMR & Fast Build System) |
+| **Styling** | Vanilla CSS (Fluid Design System) |
+| **Deployment** | Netlify (Edge Infrastructure) |
+
+---
+
+## 🚀 Initialization
 
 ### Prerequisites
-- https://nodejs.org (Latest LTS recommended)
+- [Node.js](https://nodejs.org) (v18.0 or higher recommended)
 
 ### Installation
-1. Clone the repository:
+1. **Clone the Sector Data:**
    ```bash
    git clone https://github.com/shivsahai964/AETHER.git
-   cd aether-landing-page
+   cd AETHER
    ```
 
-2. Install dependencies:
+2. **Sync Dependencies:**
    ```bash
    npm install
    ```
 
-3. Run the development server:
+3. **Initialize Environment:**
    ```bash
    npm run dev
    ```
 
-4. Build for production:
+4. **Prepare Production Bundle:**
    ```bash
    npm run build
    ```
 
+---
+
+## 📡 Transmission Status
+- **Protocol 01**: TECHNOLOGY (Neural-Spatial Computing) - **ACTIVE**
+- **Protocol 02**: EXPERIENCE (Digital Architecture) - **ACTIVE**
+- **Protocol 03**: VISION (Post-Digital Manifesto) - **ACTIVE**
+- **Protocol 04**: CONNECT (Signal Transmission) - **ACTIVE**
+
+---
+
+*“Beyond the Digital Horizon.”*  
+**AETHER LABS © 2026**
