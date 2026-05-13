@@ -2,7 +2,7 @@
 
 A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP**. This project features a cinematic 3D environment with anti-gravity physics, holographic UI elements, and advanced post-processing.
 
-![AETHER Preview](https://aetherpranav.netlify.app/)
+https://aetherpranav.netlify.app
 
 ## ✨ Features
 
@@ -27,7 +27,7 @@ A premium, immersive landing page built with **Three.js**, **Vite**, and **GSAP*
 ## 🚀 Getting Started
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) (Latest LTS recommended)
+- https://nodejs.org (Latest LTS recommended)
 
 ### Installation
 1. Clone the repository:
