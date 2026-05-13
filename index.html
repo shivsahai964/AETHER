@@ -8,6 +8,27 @@
     <meta name="description" content="Experience the future of the web with Aether. Cinematic 3D environments, neon aesthetics, and immersive interactions." />
   </head>
   <body>
+    <div id="loader" class="loader-screen">
+      <div class="scanner-line"></div>
+      <div class="loader-content">
+        <div class="main-sync-unit">
+          <div class="progress-container">
+            <div class="progress-ring-outer"></div>
+            <div class="progress-ring-inner"></div>
+            <div class="logo-pulse" data-text="AETHER">AETHER</div>
+          </div>
+          <div class="side-telemetry">
+            <div class="progress-text"><span id="progress-percent">0</span></div>
+            <div class="telemetry-label">NEURAL_SYNC</div>
+          </div>
+        </div>
+        <div class="loader-status">
+          <div id="loader-log" class="loader-log">INITIALIZING_AETHER_CORE...</div>
+          <div class="loader-bar-bg"><div id="loader-bar-fill" class="loader-bar-fill"></div></div>
+        </div>
+      </div>
+    </div>
+
     <div id="app">
       <div id="canvas-container"></div>
       
@@ -15,14 +36,14 @@
         <nav>
           <div class="logo">AETHER</div>
           <div class="nav-links">
-            <a href="#about">TECHNOLOGY</a>
+            <a href="#technology">TECHNOLOGY</a>
             <a href="#experience">EXPERIENCE</a>
             <a href="#vision">VISION</a>
-            <a href="#contact">CONNECT</a>
+            <a href="#connect">CONNECT</a>
           </div>
         </nav>
 
-        <section class="hero">
+        <section id="hero-content" class="hero">
           <h1>
             <span>BEYOND THE</span>
             <span>DIGITAL HORIZON</span>
@@ -31,13 +52,89 @@
             Immerse yourself in a next-generation sensory experience powered by neural-spatial computing and ethereal light fields.
           </p>
           <div class="cta-group">
-            <a href="#" class="btn btn-primary">ENTER VOID</a>
+            <a href="#" id="enter-void" class="btn btn-primary">ENTER VOID</a>
             <a href="#" class="btn btn-secondary">VIEW ARCHIVE</a>
           </div>
         </section>
 
+        <a href="#" id="exit-void" class="btn btn-secondary" style="display: none; position: fixed; bottom: 4rem; left: 50%; transform: translateX(-50%); z-index: 9999; pointer-events: all !important; border-color: var(--accent-cyan); color: var(--accent-cyan); background: rgba(0,0,0,0.8); backdrop-filter: blur(15px);">EXIT VOID</a>
+
+        <section id="technology" class="info-section">
+          <div class="section-tag">PROTOCOL_01</div>
+          <h2>NEURAL-SPATIAL <br> COMPUTING</h2>
+          <div class="grid-layout">
+            <div class="card">
+              <h3>AETHER CORE</h3>
+              <p>Our proprietary engine processes billions of neural-spatial packets in real-time, creating cinematic 3D environments that react to human consciousness.</p>
+            </div>
+            <div class="card">
+              <h3>LIGHT FIELDS</h3>
+              <p>Simulating ethereal light fields with 99.8% accuracy, ensuring that digital matter feels indistinguishable from physical reality.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience" class="info-section">
+          <div class="section-tag">PROTOCOL_02</div>
+          <h2>IMMERSIVE SECTORS</h2>
+          <div class="grid-layout">
+            <div class="card">
+              <h3>META-COMMERCE</h3>
+              <p>Revolutionizing the way we trade digital assets through spatial marketplaces and neural-linked transactions.</p>
+            </div>
+            <div class="card">
+              <h3>DIGITAL TWINS</h3>
+              <p>Creating exact spatial replicas of physical ecosystems for high-precision simulation and predictive analysis.</p>
+            </div>
+            <div class="card">
+              <h3>NEURAL ARCHIVE</h3>
+              <p>A decentralized vault for human consciousness, preserving digital legacies within the Aether void.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="vision" class="info-section">
+          <div class="section-tag">PROTOCOL_03</div>
+          <h2>THE POST-DIGITAL <br> MANIFESTO</h2>
+          <p class="manifesto">"The horizon is no longer a limit, but a starting point. We believe in a world where the boundary between biological and digital reality dissolves into a singular, ethereal experience."</p>
+          <div class="stat-grid">
+            <div class="mini-stat"><span>SYNC_RATE</span><strong>99.9%</strong></div>
+            <div class="mini-stat"><span>LATENCY</span><strong>0.00ms</strong></div>
+            <div class="mini-stat"><span>NODES</span><strong>4.2K</strong></div>
+          </div>
+        </section>
+
+        <section id="connect" class="info-section">
+          <div class="section-tag">PROTOCOL_04</div>
+          <h2>TRANSMIT SIGNAL</h2>
+          <div class="contact-interface">
+            <form id="signal-form">
+              <div class="input-group">
+                <label>ORIGIN_ID</label>
+                <input type="text" placeholder="YOUR NAME">
+              </div>
+              <div class="input-group">
+                <label>SIGNAL_TYPE</label>
+                <select>
+                  <option>PARTNERSHIP</option>
+                  <option>ENQUIRY</option>
+                  <option>ACCESS_REQUEST</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label>MESSAGE</label>
+                <textarea placeholder="ENCRYPT YOUR MESSAGE..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">SUBMIT SIGNAL</button>
+            </form>
+          </div>
+        </section>
+
         <aside class="holo-panel">
-          <h3>System Status</h3>
+          <div class="panel-header">
+            <span class="glitch-text">SYSTEM STATUS</span>
+            <div class="status-dot"></div>
+          </div>
           <div class="stat-row">
             <div class="stat-label">NEURAL SYNC <span>98%</span></div>
             <div class="stat-bar"><div class="stat-progress" style="--w: 98%"></div></div>
@@ -46,11 +143,14 @@
             <div class="stat-label">SPATIAL DATA <span>74%</span></div>
             <div class="stat-bar"><div class="stat-progress" style="--w: 74%"></div></div>
           </div>
-          <div class="stat-row">
-            <div class="stat-label">AETHER LINK <span>ACTIVE</span></div>
-            <div class="stat-bar"><div class="stat-progress" style="--w: 100%; background: var(--accent-purple); box-shadow: 0 0 10px var(--accent-purple)"></div></div>
+          <div id="planet-telemetry" class="telemetry-box" style="display: none;">
+            <hr style="border: 0.5px solid rgba(255,255,255,0.1); margin: 1rem 0;">
+            <h4 id="planet-name" style="color: var(--accent-cyan); margin-bottom: 0.5rem; letter-spacing: 2px;">NEURALIS</h4>
+            <div class="telemetry-row"><span>FREQUENCY</span> <span id="planet-freq">432.1 Hz</span></div>
+            <div class="telemetry-row"><span>STABILITY</span> <span id="planet-stab">STABLE</span></div>
+            <div class="telemetry-row"><span>POPULATION</span> <span id="planet-pop">0.4B</span></div>
           </div>
-          <p style="font-size: 0.6rem; color: rgba(255,255,255,0.3); margin-top: 2rem; line-height: 1.4;">
+          <p class="panel-footer">
             ENCRYPTED CONNECTION ESTABLISHED. <br>
             LOCATION: UNKNOWN SECTOR 7G.
           </p>
