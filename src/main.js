@@ -11,7 +11,9 @@ class Experience {
     this.container = document.getElementById('canvas-container');
     
     this.scene = new THREE.Scene();
-    this.camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const aspect = window.innerWidth / window.innerHeight;
+    this.camera = new THREE.PerspectiveCamera(aspect < 1 ? 85 : 75, aspect, 0.1, 1000);
+    this.camera.position.z = aspect < 1 ? 40 : 35; // Pull back more for mobile
     this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     
     this.mouse = new THREE.Vector2();
@@ -253,6 +255,14 @@ class Experience {
 
     window.addEventListener('resize', () => {
       this.camera.aspect = window.innerWidth / window.innerHeight;
+      
+      // Adaptive FOV for vertical screens
+      if (this.camera.aspect < 1) {
+        this.camera.fov = 85; // Wider for vertical
+      } else {
+        this.camera.fov = 75;
+      }
+      
       this.camera.updateProjectionMatrix();
       this.renderer.setSize(window.innerWidth, window.innerHeight);
       this.composer.setSize(window.innerWidth, window.innerHeight);
